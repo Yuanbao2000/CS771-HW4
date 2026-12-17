@@ -1,0 +1,42 @@
+{
+  "checkpoint_sha256": "a5287528af113ffbe7c0d0cb530bf66faec4eff66b172c4e820be58fb3d8b928",
+  "runs": {
+    "baseline": {
+      "implementation": "baseline",
+      "test_images": 4952,
+      "device": "cuda:0",
+      "torch": "2.9.1+cu129",
+      "torchvision": "0.24.1+cu129",
+      "threads": 4,
+      "evaluation_seconds": 85.77721101499999,
+      "map_at_0.5": 0.6086567303585022,
+      "timing_scope": "Data loading, forward/postprocessing, prediction export and COCO evaluation at IoU 0.50 for all areas. Excludes checkpoint load and figures.",
+      "prediction_count": 489880
+    },
+    "agent": {
+      "implementation": "agent",
+      "test_images": 4952,
+      "device": "cuda:0",
+      "torch": "2.9.1+cu129",
+      "torchvision": "0.24.1+cu129",
+      "threads": 4,
+      "evaluation_seconds": 82.18412216600001,
+      "map_at_0.5": 0.6086567303585022,
+      "timing_scope": "Data loading, forward/postprocessing, prediction export and COCO evaluation at IoU 0.50 for all areas. Excludes checkpoint load and figures.",
+      "prediction_count": 489880
+    }
+  },
+  "identical_image_prediction_lists": 4952,
+  "test_image_count": 4952,
+  "display_score_threshold": 0.5,
+  "display_images": [
+    {
+      "id": 3201,
+      "file_name": "006453.jpg"
+    },
+    {
+      "id": 3202,
+      "file_name": "006454.jpg"
+    }
+  ]
+}

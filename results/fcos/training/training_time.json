@@ -1,0 +1,13 @@
+{
+  "run_id_utc": "hw4_b_20261212T010900Z",
+  "gpu": "Tesla T4",
+  "voc_split": "VOC 2007 trainval",
+  "verified_images": 5011,
+  "precision": "CUDA mixed precision (fp16)",
+  "warmup_epochs": 1,
+  "training_epochs": 10,
+  "training_phase_seconds": 1347.73,
+  "training_phase_measurement": "From Start training ... to All done!, including the final checkpoint write",
+  "timing_source": "Training cell console in the completed Colab notebook, displayed to 0.01 seconds",
+  "plot_source": "Original PNG embedded in the completed Colab notebook"
+}

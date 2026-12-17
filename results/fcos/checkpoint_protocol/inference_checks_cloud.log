@@ -1,0 +1,9 @@
+test_empty_after_threshold_and_after_clipping (__main__.FCOSInferenceChecks) ... ok
+test_nms_suppresses_same_class_across_levels_and_keeps_other_classes (__main__.FCOSInferenceChecks) ... ok
+test_per_level_topk_and_per_image_limit (__main__.FCOSInferenceChecks) ... ok
+test_yx_point_and_stride_are_decoded_before_clipping (__main__.FCOSInferenceChecks) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.072s
+
+OK

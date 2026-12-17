@@ -1,0 +1,56 @@
+loading annotations into memory...
+Done (t=0.16s)
+creating index...
+index created!
+Downloading: "https://download.pytorch.org/models/resnet18-f37072fd.pth" to ~/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth
+
+  0%|          | 0.00/44.7M [00:00<?, ?B/s]
+ 17%|█▋        | 7.62M/44.7M [00:00<00:00, 79.9MB/s]
+ 34%|███▍      | 15.2M/44.7M [00:00<00:00, 71.2MB/s]
+ 50%|████▉     | 22.1M/44.7M [00:00<00:00, 61.5MB/s]
+ 66%|██████▋   | 29.6M/44.7M [00:00<00:00, 67.3MB/s]
+ 83%|████████▎ | 37.1M/44.7M [00:00<00:00, 69.4MB/s]
+ 98%|█████████▊| 43.9M/44.7M [00:00<00:00, 66.5MB/s]
+100%|██████████| 44.7M/44.7M [00:00<00:00, 67.3MB/s]
+agent: 4952 images on cuda:0
+Test: [00010/00155]	Time 0.56 (0.56)
+Test: [00020/00155]	Time 0.43 (0.49)
+Test: [00030/00155]	Time 0.41 (0.46)
+Test: [00040/00155]	Time 0.39 (0.44)
+Test: [00050/00155]	Time 0.40 (0.44)
+Test: [00060/00155]	Time 0.39 (0.43)
+Test: [00070/00155]	Time 0.42 (0.43)
+Test: [00080/00155]	Time 0.41 (0.42)
+Test: [00090/00155]	Time 0.39 (0.42)
+Test: [00100/00155]	Time 0.42 (0.42)
+Test: [00110/00155]	Time 0.41 (0.42)
+Test: [00120/00155]	Time 0.40 (0.42)
+Test: [00130/00155]	Time 0.41 (0.42)
+Test: [00140/00155]	Time 0.40 (0.42)
+Test: [00150/00155]	Time 0.38 (0.41)
+loading annotations into memory...
+Done (t=0.05s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=3.79s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=6.52s).
+Accumulating evaluation results...
+DONE (t=1.06s).
+ Average Precision  (AP) @[ IoU=0.50:0.50 | area=   all | maxDets=100 ] = 0.609
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.609
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = -1.000
+ Average Precision  (AP) @[ IoU=0.50:0.50 | area= small | maxDets=100 ] = -1.000
+ Average Precision  (AP) @[ IoU=0.50:0.50 | area=medium | maxDets=100 ] = -1.000
+ Average Precision  (AP) @[ IoU=0.50:0.50 | area= large | maxDets=100 ] = -1.000
+ Average Recall     (AR) @[ IoU=0.50:0.50 | area=   all | maxDets=  1 ] = 0.510
+ Average Recall     (AR) @[ IoU=0.50:0.50 | area=   all | maxDets= 10 ] = 0.824
+ Average Recall     (AR) @[ IoU=0.50:0.50 | area=   all | maxDets=100 ] = 0.890
+ Average Recall     (AR) @[ IoU=0.50:0.50 | area= small | maxDets=100 ] = -1.000
+ Average Recall     (AR) @[ IoU=0.50:0.50 | area=medium | maxDets=100 ] = -1.000
+ Average Recall     (AR) @[ IoU=0.50:0.50 | area= large | maxDets=100 ] = -1.000
+Evaluation wall time: 82.184 s
