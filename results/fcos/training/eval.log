@@ -1,0 +1,100 @@
+{'dataset': {'img_folder': '../data/VOCdevkit/VOC2007/JPEGImages',
+             'json_folder': '../data',
+             'name': 'VOC2007',
+             'test': 'test',
+             'train': 'trainval'},
+ 'devices': ['cuda:0'],
+ 'dtype': 'fp16',
+ 'input': {'img_max_size': 480,
+           'img_mean': [0.485, 0.456, 0.406],
+           'img_min_size': [256, 288, 320],
+           'img_std': [0.229, 0.224, 0.225]},
+ 'loader': {'batch_size': 4, 'num_workers': 4},
+ 'model': {'backbone': 'resnet18',
+           'backbone_freeze_bn': True,
+           'backbone_out_feats': ['layer2', 'layer3', 'layer4'],
+           'backbone_out_feats_dims': [128, 256, 512],
+           'fpn_feats_dim': 256,
+           'fpn_strides': [8, 16, 32, 64, 128],
+           'img_max_size': 480,
+           'img_mean': [0.485, 0.456, 0.406],
+           'img_min_size': [256, 288, 320],
+           'img_std': [0.229, 0.224, 0.225],
+           'num_classes': 20,
+           'regression_range': [(0, 64),
+                                (64, 128),
+                                (128, 256),
+                                (256, 512),
+                                (512, 1000)],
+           'test_cfg': {'detections_per_img': 100,
+                        'nms_thresh': 0.6,
+                        'score_thresh': 0.1,
+                        'topk_candidates': 1000},
+           'train_cfg': {'center_sampling_radius': 1.5}},
+ 'model_name': 'FCOS',
+ 'opt': {'epochs': 10,
+         'learning_rate': 0.005,
+         'momentum': 0.9,
+         'schedule_gamma': 0.1,
+         'schedule_steps': [],
+         'schedule_type': 'cosine',
+         'type': 'SGD',
+         'warmup': True,
+         'warmup_epochs': 1,
+         'weight_decay': 0.0001},
+ 'output_folder': '../logs',
+ 'test_cfg': {'detections_per_img': 100,
+              'nms_thresh': 0.6,
+              'score_thresh': 0.1,
+              'topk_candidates': 1000},
+ 'train_cfg': {'center_sampling_radius': 1.5}}
+loading annotations into memory...
+Done (t=0.05s)
+creating index...
+index created!
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py:431: UserWarning: This DataLoader will create 4 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+=> loading checkpoint '/content/cs771_hw4_final/logs/det_voc_fcos_hw4_b_20261218T035344Z/model_final.pth.tar'
+Loading model ...
+
+Start testing ...
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py:437: UserWarning: This DataLoader will create 4 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+Test: [00100/01238]	Time 0.09 (0.09)
+Test: [00200/01238]	Time 0.08 (0.09)
+Test: [00300/01238]	Time 0.09 (0.09)
+Test: [00400/01238]	Time 0.09 (0.09)
+Test: [00500/01238]	Time 0.09 (0.09)
+Test: [00600/01238]	Time 0.09 (0.09)
+Test: [00700/01238]	Time 0.08 (0.09)
+Test: [00800/01238]	Time 0.09 (0.09)
+Test: [00900/01238]	Time 0.09 (0.09)
+Test: [01000/01238]	Time 0.08 (0.09)
+Test: [01100/01238]	Time 0.09 (0.09)
+Test: [01200/01238]	Time 0.08 (0.09)
+loading annotations into memory...
+Done (t=0.04s)
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=3.47s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *bbox*
+DONE (t=26.59s).
+Accumulating evaluation results...
+DONE (t=8.91s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.314
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.584
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.302
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.046
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.167
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.403
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.311
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.477
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.512
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.142
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.402
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.603
+All done! Total time: 153.02 sec

@@ -1,0 +1,14 @@
+{
+  "run_id_utc": "hw4_b_20261218T035344Z",
+  "source_commit": "Yuanbao2000/CS771-HW4 a2d4d232cf98368bfe2a5c1aa68f8fe35bb9503f",
+  "checkpoint_filename": "model_final.pth.tar",
+  "checkpoint_sha256": "d87aaf29fde182dc5f8f4a51df46cd8d075e3bdd4d5d5015ae0d100e409e0ba9",
+  "evaluation_split": "VOC 2007 test",
+  "test_images": 4952,
+  "predictions": 485386,
+  "map_at_0.5": 0.5842461915077013,
+  "map_at_0.5_percent": 58.42461915077013,
+  "evaluation_seconds": 153.02,
+  "training_phase_seconds": 1344.872,
+  "gpu": "Tesla T4"
+}

@@ -1,13 +1,21 @@
 {
-  "run_id_utc": "hw4_b_20261212T010900Z",
+  "run_id_utc": "hw4_b_20261218T035344Z",
+  "training_phase_seconds": 1344.872,
+  "training_command_wall_seconds": 1362.587,
+  "training_phase_measurement": "Start training ... to All done!, including the final checkpoint write",
   "gpu": "Tesla T4",
-  "voc_split": "VOC 2007 trainval",
-  "verified_images": 5011,
-  "precision": "CUDA mixed precision (fp16)",
-  "warmup_epochs": 1,
-  "training_epochs": 10,
-  "training_phase_seconds": 1347.73,
-  "training_phase_measurement": "From Start training ... to All done!, including the final checkpoint write",
-  "timing_source": "Training cell console in the completed Colab notebook, displayed to 0.01 seconds",
-  "plot_source": "Original PNG embedded in the completed Colab notebook"
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "cuda": "13.0",
+  "loss_samples_per_term": 1375,
+  "compute_loss_source_sha256": "f62216d2acd5407a96eeb095128b35af85cc0760681a85607f74425b2f9b0c6f",
+  "command": [
+    "-u",
+    "train_det.py",
+    "configs/det_voc_fcos.yaml",
+    "--output",
+    "hw4_b_20261218T035344Z",
+    "-c",
+    "0"
+  ]
 }
